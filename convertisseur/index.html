@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Convertisseur de longueur, masse et température.">
+  <title>Convertisseur d'unités</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <main class="converter">
+    <header><p class="eyebrow">Outil interactif</p><h1>Convertisseur d'unités</h1><p>Choisissez une catégorie, une valeur et les unités souhaitées.</p></header>
+    <form id="converter-form" class="converter-form">
+      <label for="category">Catégorie</label>
+      <select id="category">
+        <option value="length">Longueur</option><option value="mass">Masse</option><option value="temperature">Température</option>
+      </select>
+      <label for="value">Valeur à convertir</label>
+      <input id="value" type="number" step="any" placeholder="Ex. : 12.5" required>
+      <div class="unit-row">
+        <div><label for="from-unit">Unité de départ</label><select id="from-unit"></select></div>
+        <button id="swap-button" type="button" class="swap" aria-label="Inverser les unités">⇄</button>
+        <div><label for="to-unit">Unité d'arrivée</label><select id="to-unit"></select></div>
+      </div>
+      <button class="convert-button" type="submit">Convertir</button>
+    </form>
+    <section class="result-panel" aria-live="polite"><p>Résultat</p><output id="result">Le résultat apparaîtra ici.</output></section>
+    <p id="error-message" class="error" role="status"></p>
+    <footer>Les conversions utilisent les unités métriques et les formules de température indiquées dans le script.</footer>
+  </main>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CV et portfolio personnel.">
+  <title>CV - Portfolio personnel</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="hero" id="haut">
+    <nav class="nav container" aria-label="Navigation principale">
+      <a class="brand" href="#haut">Mon Portfolio</a>
+      <div class="nav-links">
+        <a href="#formation">Formation</a><a href="#experiences">Expériences</a>
+        <a href="#competences">Compétences</a><a href="#projets">Projets</a><a href="#contact">Contact</a>
+      </div>
+      <button id="theme-toggle" class="button button-light" type="button" aria-pressed="false">Mode sombre</button>
+    </nav>
+    <section class="hero-content container">
+      <img class="avatar" src="images/avatar.svg" alt="Illustration de profil à remplacer par votre photo">
+      <div><p class="eyebrow">CV · Portfolio</p><h1>[Prénom NOM]</h1>
+        <p class="lead">Étudiant(e) en [filière] — [objectif professionnel]</p>
+        <p>Je suis une personne motivée, curieuse et intéressée par le développement de projets numériques.</p>
+        <a class="button" href="#contact">Me contacter</a>
+      </div>
+    </section>
+  </header>
+  <main class="container content">
+    <section id="formation" class="section"><h2>Formation</h2><article class="info-card"><h3>[Diplôme / formation]</h3><p>[Établissement] · [Année]</p><p>[Description courte de la formation.]</p></article></section>
+    <section id="experiences" class="section"><h2>Expériences / Stages</h2><article class="info-card"><h3>[Poste ou expérience]</h3><p>[Organisme] · [Période]</p><p>[Missions et activités réalisées.]</p></article><p class="note">Si vous n’avez pas encore d’expérience professionnelle, présentez ici vos projets universitaires.</p></section>
+    <section id="competences" class="section"><h2>Compétences</h2><div class="skills">
+      <div class="skill"><span>HTML</span><div class="skill-track"><span data-level="75"></span></div></div>
+      <div class="skill"><span>CSS</span><div class="skill-track"><span data-level="65"></span></div></div>
+      <div class="skill"><span>JavaScript</span><div class="skill-track"><span data-level="45"></span></div></div>
+    </div><p class="note">Modifiez les compétences et les niveaux selon votre situation réelle.</p></section>
+    <section id="projets" class="section"><h2>Projets</h2><div class="cards">
+      <article class="info-card"><h3>[Projet universitaire]</h3><p>[Objectif et rôle dans le projet.]</p></article>
+      <article class="info-card"><h3>[Projet personnel]</h3><p>[Outils utilisés et résultat.]</p></article>
+    </div></section>
+    <section id="contact" class="section"><h2>Contact</h2><form id="contact-form" class="form-card" novalidate>
+      <label for="nom">Nom complet</label><input id="nom" name="nom" type="text" required>
+      <label for="email">Adresse e-mail</label><input id="email" name="email" type="email" required>
+      <label for="message">Message</label><textarea id="message" name="message" rows="5" required></textarea>
+      <button class="button" type="submit">Envoyer</button><p id="form-message" class="form-message" role="status" aria-live="polite"></p>
+    </form></section>
+  </main>
+  <button id="back-to-top" class="back-top" type="button" aria-label="Retour en haut">↑</button>
+  <footer class="footer"><p>© <span id="current-year"></span> [Prénom NOM] · Portfolio personnel</p></footer>
+</body>
+</html>

@@ -1,0 +1,25 @@
+* { box-sizing:border-box; }
+body { margin:0; min-height:100vh; display:grid; place-items:center; padding:25px 12px; font-family:Arial,sans-serif; color:#243447; background:linear-gradient(135deg,#e9f4ef,#edf1fb); }
+.game { width:min(760px,100%); background:#fff; padding:clamp(22px,5vw,42px); border-radius:22px; box-shadow:0 18px 55px #213a3518; text-align:center; }
+header h1 { font-size:clamp(2rem,6vw,3rem); margin:6px 0; }
+.eyebrow { color:#15836f; text-transform:uppercase; letter-spacing:.14em; font-size:.8rem; font-weight:bold; }
+.scoreboard { display:grid; grid-template-columns:1fr 1fr; gap:14px; margin:28px 0 12px; }
+.scoreboard article { background:#edf5f2; border-radius:14px; padding:16px; display:grid; gap:4px; }
+.scoreboard span { color:#5c706a; }
+.scoreboard strong { font-size:2.5rem; color:#147c6c; }
+.goal { color:#62746e; }
+.choices { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; margin:28px 0; }
+.choice { border:2px solid #d9e7e2; border-radius:14px; background:#fff; padding:18px 8px; display:grid; gap:8px; color:#263c36; cursor:pointer; transition:transform .2s,border-color .2s,background .2s; }
+.choice:hover { transform:translateY(-4px); border-color:#168b78; background:#f1faf6; }
+.choice span { font-size:2.6rem; }
+.round-result { min-height:115px; padding:18px; border-radius:14px; background:#f5f8f7; }
+.round-result p { margin:0; color:#62746e; }
+.round-result h2 { margin:8px 0; }
+.game-actions button { border:0; border-radius:9px; padding:12px 18px; color:#fff; background:#167d6b; font-weight:bold; cursor:pointer; }
+.history-section { text-align:left; margin-top:30px; border-top:1px solid #e3ebe7; padding-top:18px; }
+.history-section h2 { font-size:1.2rem; }
+#history-list { padding-left:24px; color:#53665f; }
+#history-list li { padding:5px 0; }
+button:focus-visible { outline:3px solid #167d6b66; outline-offset:3px; }
+@media (max-width:520px) { .choices { gap:7px; } .choice { padding:13px 4px; } .choice span { font-size:2rem; } .choice strong { font-size:.9rem; } }
+@media (prefers-reduced-motion:reduce) { * { transition:none !important; } }

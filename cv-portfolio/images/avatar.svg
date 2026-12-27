@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-labelledby="title">
+<title id="title">Illustration de profil à remplacer par une photo personnelle</title>
+<rect width="400" height="400" rx="36" fill="#e7f0ee"/>
+<circle cx="200" cy="145" r="78" fill="#d7a98c"/>
+<path d="M120 145c0-65 35-103 84-103 57 0 88 43 80 111-17-28-40-39-72-39-32 0-62 13-92 31z" fill="#263d4b"/>
+<path d="M70 400c7-100 58-151 130-151s123 51 130 151" fill="#0e827a"/>
+<path d="M150 190q50 35 100 0" fill="none" stroke="#754d42" stroke-width="7" stroke-linecap="round"/>
+<circle cx="170" cy="148" r="6" fill="#263d4b"/><circle cx="230" cy="148" r="6" fill="#263d4b"/>
+</svg>
